@@ -7,9 +7,9 @@
 
 AI video storyboard and prompts for Kling, Seedance, Veo and Sora.
 
-**30 秒核心结论：** 7 要素单镜头结构 · 适配可灵 / 即梦 / Veo / Sora 4 大视频模型 · 38 种运镜字典 · MIT 开源 0 元 · 更新于 2026-11-21。
+**第一次使用可以这样试**　打开[分镜示例](examples/example-prompts.md)，把主体动作替换成自己的创意，再选[目标视频模型](models/)整理逐镜提示词。
 
-**一键安装 / 收藏：** `npx skills add ouxxyy/ouba-classmate --skill storyboard-scavenger` ｜ `claude plugin marketplace add ouxxyy/ouba-classmate` ｜ `gh api -X PUT /user/starred/ouxxyy/storyboard-scavenger`
+**安装：** `npx skills add ouxxyy/ouba-classmate --skill seedance-storyboard`
 
 **开始使用：** [安装 Skill](#quick-start) · [平台工作流](models/) · [分镜案例](examples/example-prompts.md)。
 
