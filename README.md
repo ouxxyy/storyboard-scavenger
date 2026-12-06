@@ -1,4 +1,11 @@
-# Storyboard Scavenger｜AI 视频分镜与提示词生成 Skill
+# Storyboard Scavenger｜可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 AI 视频分镜与提示词 Skill
+
+<p align="center">
+  <a href="README_EN.md">🌐 English README</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/">🎬 15 套可直接复制商业分镜 Prompt 库</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/tools/storyboard-scavenger/">📖 安装与工作流指南</a> ·
+  <a href="https://github.com/ouxxyy/ouba-classmate">⭐ 合集主仓 ouba-classmate</a>
+</p>
 
 <!-- discovery:start -->
 ## AI 视频分镜与可灵、即梦提示词生成
