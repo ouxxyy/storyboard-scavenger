@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/">🎬 15 套可直接复制商业分镜 Prompt 库</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/tools/storyboard-scavenger/">📖 安装与工作流指南</a> ·
+  <a href="https://oubacareer.com/storyboard-prompts/">🎬 15 套可直接复制商业分镜 Prompt 库</a> ·
+  <a href="https://oubacareer.com/tools/storyboard-scavenger/">📖 安装与工作流指南</a> ·
   <a href="https://github.com/ouxxyy/ouba-classmate">⭐ 合集主仓 ouba-classmate</a>
 </p>
 
